@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Li Subha Letterpress';
+  src: url('/Li Subha Letterpress Unicode.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Li Subha Letterpress';
+  src: url('/Li Subha Letterpress Unicode Italic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@theme {
+  --color-primary: #6BC467;
+  --font-rajdhani: "Rajdhani", sans-serif;
+  --font-subha: "Li Subha Letterpress", sans-serif;
+}
+
+body {
+  font-family: var(--font-subha);
+  @apply bg-slate-50 text-slate-900;
+}
